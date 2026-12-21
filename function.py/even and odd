@@ -1,0 +1,16 @@
+
+def num_list(numbers):
+    even_count= 0
+    odd_count = 0
+    sum_of_even = 0
+    sum_of_odd = 0
+
+    for i in numbers:
+        if i % 2 == 0:
+            even_count = even_count + 1
+            sum_of_even = sum_of_even + i
+        else:
+            odd_count = odd_count + 1
+            sum_of_odd = sum_of_odd + i
+    return even_count,odd_count,"total sum of even numbers = ", sum_of_even,"total sum of odd numbers = ",sum_of_odd
+print(num_list([1, 2, 3, 4, 5, 6]))
