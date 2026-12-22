@@ -6,4 +6,4 @@ def sum_square(a):
         total = i * i   
         count = total + count    # 1 * 1 = 1 , total = 1// 2*2 = 4 total = 5//3*3 = 9+5 = 14
     return count
-print(sum_square(3))
+print(sum_square(10))
