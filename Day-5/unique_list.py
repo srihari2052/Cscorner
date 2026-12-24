@@ -1,8 +1,6 @@
 
-def unique_list(numbers):
-    result = []
-    for i in numbers:
-        if i not in result:
-            result.append(i)
-    return result
-print(unique_list([1, 2, 2, 3, 4, 4, 5]))
+def count_words(sentences):
+    sentences.split()
+    words = sentences.split()
+    return len(words)
+print(count_words("i am learining python"))
